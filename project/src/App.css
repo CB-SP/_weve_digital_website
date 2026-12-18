@@ -1,0 +1,12 @@
+.highlight{
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    text-transform: uppercase;
+    font-size: var(--text-xs    );
+    font-weight: var(--weight-bd);
+}
