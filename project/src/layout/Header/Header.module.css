@@ -1,0 +1,25 @@
+.header {
+    z-index: 10;
+    position: fixed;
+    width: 100%;
+    border-bottom: 1px solid #ffffff1c;
+
+    @media screen and (max-width: 990px) {
+        display: flex;
+        justify-content: space-between;
+        padding: 0 1rem;
+        align-items: center;
+        height: 70px;
+        background-color: var(--color-primary-deep);
+        color: var(--color-text-muted);
+    }
+
+    @media screen and (min-width: 991px) {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        height: 80px;
+        background-color: var(--color-primary-deep);
+        color: var(--color-text-muted);
+    }
+}
