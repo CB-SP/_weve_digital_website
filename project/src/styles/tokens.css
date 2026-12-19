@@ -1,0 +1,72 @@
+:root {
+    /* Brand - Identidade visual */
+    --color-primary: #00005A;
+    --color-primary-deep: #050528;
+    --color-accent: #2A0BD0;
+    --color-purple: #8F06C9;
+    --color-light-purple: #B95CF1;
+
+    /* Background - Fundos */
+    --color-white: #FFFFFF;
+    --color-background-light: #F6F4FC;
+    --color-blue-deep: #03032C;
+    --color-background-night: #02021E;
+
+    /* Text - Tipografia */
+    --color-text-dark: #14123A;
+    --color-text-muted: #6D6A87; 
+    --color-text-gray: #A4A4B2;
+
+    /* Borders - Bordas */
+    --color-border: #E4E0F1;
+
+    /* States - Estados */
+    --color-success: #B9FFE0;
+    --color-error: #FA6688;
+
+    /* Gradients - Gradientes */
+    --gradient-primary: linear-gradient(135deg,
+            #3F08C7 0%,
+            #8F06C9 100%);
+
+    /*TIPOGRAFIA*/
+    --font: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+
+    /*TOKENS de TAMANHO*/
+    /*Text Size--*/
+    --text-xs: 12px;
+    --text-sm: 14px;
+    --text-md: 16px;
+    --text-xm: 1.05rem;
+    --text-lg: 18px;
+    --text-xl: 20px;
+    --text-2xl: 24px;
+    --text-3xl: 28px;
+
+    /*Spacing*/
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 12px;
+    --space-lg: 16px;
+    --space-xl: 24px;
+    --space-2xl: 32px;
+    --space-3xl: 48px;
+
+    /*Border Radius*/
+    --radius-xs: 6px;
+    --radius-sm: 8px;
+    --radius-md: 10px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+    --radius-full: 9999px;
+
+    /*Text Weigth*/
+    --weight-lg: lighter;
+    --weight-nl: normal;
+    --weight-nl1: 300;
+    --weight-sb: 400;
+    --weight-bd: 500;
+    --weight-br: bold;
+
+}
